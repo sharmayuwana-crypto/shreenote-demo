@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shree Note Industries | Premium Notebook Manufacturer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    background:#0f172a;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#1e293b;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1519681393784-d120267933ba');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+.btn{
+    background:#38bdf8;
+    padding:12px 25px;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:500;
+}
+
+section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.products{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.product-box{
+    background:white;
+    width:280px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.product-box:hover{
+    transform:translateY(-5px);
+}
+
+.product-box img{
+    width:100%;
+    border-radius:8px;
+    margin-bottom:15px;
+}
+
+.why{
+    background:#e2e8f0;
+}
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+}
+
+.whatsapp a{
+    background:#25D366;
+    color:white;
+    padding:15px 20px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Shree Note Industries</h2>
+    <p>Premium Quality Notebook Manufacturer</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#why">Why Us</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+    <h1>Manufacturing Excellence in Every Page</h1>
+    <p>Supplying High-Quality School & Wholesale Notebooks Across India</p>
+    <a href="#contact" class="btn">Get Wholesale Quote</a>
+</section>
+
+<section id="products">
+    <h2>Our Products</h2>
+    <div class="products">
+        <div class="product-box">
+            <img src="https://images.unsplash.com/photo-1588072432836-e10032774350" alt="">
+            <h3>Spiral Notebooks</h3>
+            <p>Strong binding with premium quality paper.</p>
+        </div>
+
+        <div class="product-box">
+            <img src="https://images.unsplash.com/photo-1581091012184-5c36c6b7b99b" alt="">
+            <h3>School Copies</h3>
+            <p>Smooth A1 grade paper for better writing.</p>
+        </div>
+
+        <div class="product-box">
+            <img src="https://images.unsplash.com/photo-1508780709619-79562169bc64" alt="">
+            <h3>Graph & Map Books</h3>
+            <p>Ideal for schools and educational institutions.</p>
+        </div>
+    </div>
+</section>
+
+<section class="why" id="why">
+    <h2>Why Choose Us?</h2>
+    <p>✔ Premium Paper Quality</p>
+    <p>✔ Affordable Wholesale Pricing</p>
+    <p>✔ Bulk Order Supply</p>
+    <p>✔ Trusted by Schools & Retailers</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Phone:</strong> +91-9000000000</p>
+    <p><strong>Email:</strong> info@shreenoteindustries.in</p>
+    <p><strong>Location:</strong> Varanasi, Uttar Pradesh, India</p>
+</section>
+
+<div class="whatsapp">
+    <a href="https://wa.me/919000000000" target="_blank">WhatsApp Us</a>
+</div>
+
+<footer>
+    <p>© 2026 Shree Note Industries | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
